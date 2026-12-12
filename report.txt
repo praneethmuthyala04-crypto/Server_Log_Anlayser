@@ -1,0 +1,53 @@
+========== SERVER LOG ANALYSER REPORT ==========
+
+Total log records: 13
+
+IP ADDRESS       DATE          TIME       PAGE                 STATUS
+--------------------------------------------------------------------------
+192.168.1.1      06/Dec/2026  10:15:30   /home                200
+192.168.1.2      06/Dec/2026  10:20:15   /login               200
+192.168.1.1      06/Dec/2026  10:30:10   /about               200
+192.168.1.3      06/Dec/2026  11:10:20   /contact             404
+192.168.1.2      06/Dec/2026  11:25:40   /home                200
+192.168.1.3      06/Dec/2026  11:40:10   /wrong               404
+192.168.1.3      06/Dec/2026  12:05:20   /error               500
+192.168.1.4      06/Dec/2026  12:15:30   /home                200
+192.168.1.3      06/Dec/2026  12:30:10   /missing             404
+192.168.1.4      06/Dec/2026  13:10:20   /login               200
+192.168.1.5      06/Dec/2026  13:20:30   /about               500
+192.168.1.1      06/Dec/2026  14:15:40   /home                200
+192.168.1.2      06/Dec/2026  14:30:10   /contact             200
+
+STATUS CODE REPORT
+------------------
+Status 200 : 8 requests
+Status 404 : 3 requests
+Status 500 : 2 requests
+
+TOP 10 IP ADDRESSES
+--------------------
+192.168.1.3               : 4 requests
+192.168.1.1               : 3 requests
+192.168.1.2               : 3 requests
+192.168.1.4               : 2 requests
+192.168.1.5               : 1 requests
+
+TOP 10 REQUESTED PAGES
+--------------------
+/home                     : 4 requests
+/login                    : 2 requests
+/about                    : 2 requests
+/contact                  : 2 requests
+/wrong                    : 1 requests
+/error                    : 1 requests
+/missing                  : 1 requests
+
+BUSIEST HOUR
+Hour: 10:00 - 11:00
+Total requests: 3
+
+IP ADDRESSES WITH REPEATED ERRORS
+---------------------------------
+WARNING: 192.168.1.3 | 404 Errors: 3 | 500 Errors: 1
+
+========== END OF REPORT ==========
